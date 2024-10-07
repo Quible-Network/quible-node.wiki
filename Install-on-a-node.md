@@ -32,6 +32,8 @@ Follow these instructions for an easy almost-one-click setup process that will h
 
 Before you launch your stack, be sure to read the requirements as outlined in this document. Before you can completely launch your stack, you will have to provide some parameters, such as what type of EC2 instance (either `t2.micro` or `t2.large`) as well as providing the ECDSA signing key for the node.
 
+**RECOMMENDED**: Create/upload an SSH EC2 KeyPair in your AWS Console before launching the stack. This will make it easier to access the instance, and troubleshoot your installation. You will need to select an existing KeyPair when launching your stack.
+
 To start launching your start, click here: [![Launch CloudFormation Stack](https://s3.amazonaws.com/cloudformation-examples/cloudformation-launch-stack.png)](https://console.aws.amazon.com/cloudformation/home?region=us-east-1#/stacks/new?stackName=quible-node&templateURL=https://quible-releases.s3.amazonaws.com/cloudformation-template.json)
 
 ## Installation: Manual
