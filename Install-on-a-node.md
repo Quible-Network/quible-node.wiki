@@ -26,7 +26,17 @@
 
   - Use the AWS EC2 `t2.large` with Ubuntu Server Linux if you want to launch a long-term node that will be ready to re-use when Quible mainnet is launched.
 
-## Installation
+## Installation: CloudFormation
+
+Follow these instructions for an easy almost-one-click setup process that will handle most of the provisioning process required.
+
+Before you launch your stack, be sure to read the requirements as outlined in this document. Before you can completely launch your stack, you will have to provide some parameters, such as what type of EC2 instance (either `t2.micro` or `t2.large`) as well as providing the ECDSA signing key for the node.
+
+To start launching your start, click here: [![Launch CloudFormation Stack](https://s3.amazonaws.com/cloudformation-examples/cloudformation-launch-stack.png)](https://console.aws.amazon.com/cloudformation/home?region=us-east-1#/stacks/new?stackName=quible-node&templateURL=https://quible-releases.s3.amazonaws.com/cloudformation-template.json)
+
+## Installation: Manual
+
+Follow these instructions after you’ve provisioned an EC2 instance and you have sufficient SSH access to the machine.
 
 To start an install, run this command:
 
